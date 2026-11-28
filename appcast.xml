@@ -9,6 +9,26 @@
     <language>en</language>
     <!-- releases: newest first -->
     <item>
+      <title>Version 1.0.1</title>
+      <pubDate>Sat, 28 Nov 2026 19:17:12 +0000</pubDate>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[Introducing **StackDock Pro** — a one-time $2.99 purchase, yours forever, major updates included.
+
+**Pro features**
+- Unlimited app groups (Free includes up to 3)
+- Network usage by app
+- Detailed breakdowns: click CPU, GPU, RAM, Disk or Network to see what's using it
+
+Every Mac gets a **1-day free trial** of Pro. Buy at stackdockmac.vercel.app, then paste your license key into **Settings → Pro**. A license works on up to 3 of your Macs.
+
+**Also in this release**
+- Settings → About shows the real version and lets you check for updates
+- Privacy Policy link in Settings]]></description>
+      <enclosure url="https://github.com/taipham1803/stackdock-releases/releases/download/v1.0.1/StackDock-1.0.1.dmg" type="application/octet-stream" sparkle:edSignature="2x9vGSG/mK5FLYRRz1GqZHlseDkvVjC1ZOg49VZIWkweA0PaMAe/r+yGXWzv6Hkk8XlMm+BW30iS6gjMuozwAQ==" length="3159472" />
+    </item>
+    <item>
       <title>Version 1.0.0</title>
       <pubDate>Sat, 28 Nov 2026 08:03:30 +0000</pubDate>
       <sparkle:version>1</sparkle:version>
