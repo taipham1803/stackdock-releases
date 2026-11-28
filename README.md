@@ -26,6 +26,18 @@ All versions are on the [Releases](https://github.com/taipham1803/stackdock-rele
 
 Every build is signed with a Developer ID and notarized by Apple.
 
+## Free & Pro
+
+StackDock is free to use. **StackDock Pro** is a one-time **$2.99** purchase — no subscription,
+major updates included, use it on up to 3 of your Macs:
+
+- Unlimited app groups (Free: up to 3)
+- Network usage by app
+- Click CPU, memory, disk or GPU for a per-app breakdown
+
+Every download includes a **1-day Pro trial**. Buy Pro at
+<https://stackdockmac.vercel.app/#pricing>, then paste your key in **Settings → Pro**.
+
 ## Updates
 
 StackDock checks for updates once a day and lets you install them in one click.

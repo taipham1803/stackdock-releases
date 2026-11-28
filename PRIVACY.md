@@ -3,8 +3,8 @@
 _Effective date: November 28, 2026_
 
 StackDock is a macOS app made by an independent developer (Tai Pham). This policy explains
-what the app does with your data. In short: **everything stays on your Mac, except the
-few network requests listed below — and none of them go to us.**
+what the app does with your data. In short: **StackDock works on your Mac, has no analytics
+or tracking, and the only personal data we ever receive is what you give us when you buy Pro.**
 
 ## Data stored on your Mac
 
@@ -43,12 +43,37 @@ StackDock makes network requests only in these cases:
    These tokens stay on your Mac and are never sent anywhere else. The responses are shown
    in the sidebar and not stored or shared.
 
+## Buying StackDock Pro
+
+- **Downloaded version (website / GitHub):** purchases are processed by
+  [Polar](https://polar.sh), our merchant of record. Polar collects your name, email,
+  billing country and payment details to process the payment and handle taxes, under
+  Polar's own privacy policy. We receive your name, email, country, order details and
+  license key — never your card details.
+- **Mac App Store version:** purchases are made through Apple. We only receive anonymous
+  sales reports from Apple.
+
+## License checks
+
+When you activate Pro with a license key, and about once a week afterwards, StackDock sends
+to Polar's license server (`api.polar.sh`): your **license key**, the **activation ID**, and
+your **Mac's name** as the activation label (so you can recognise and remove devices in the
+Polar customer portal). Nothing else about your Mac or your usage is sent.
+
+The 1-day free trial is tracked locally on your Mac; nothing is sent for it.
+
 ## What we don't do
 
 - No analytics, telemetry or crash reporting
 - No advertising or tracking SDKs
-- No account, and no collection of names, emails or contacts
-- We never sell or share data — we don't have any
+- No account to create; we only know your name and email if you buy Pro
+- We never sell or share your data
+
+## Data retention and deletion
+
+We keep purchase records (name, email, license key) for as long as needed to provide your
+license and meet tax and accounting obligations. Email us to delete or export your data at
+any time; data held by Polar or Apple can also be managed directly with them.
 
 ## Mac App Store version
 
@@ -58,7 +83,7 @@ Apple delivers them. Apple may provide us aggregated, anonymized App Store stati
 
 ## Children
 
-StackDock is not directed at children under 13 and collects no personal information.
+StackDock is not directed at children under 13. We do not knowingly collect personal information from children.
 
 ## Changes
 
