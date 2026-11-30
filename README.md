@@ -3,7 +3,7 @@
 A workspace sidebar for macOS — app groups, live window previews, per-app CPU/RAM,
 saved workspaces and AI-usage widgets, in a floating sidebar that replaces the Dock.
 
-Website: <https://stackdockmac.vercel.app>
+Website: <https://taipham1803.github.io/stackdock-releases/>
 
 ## Download
 
@@ -36,7 +36,7 @@ major updates included, use it on up to 3 of your Macs:
 - Click CPU, memory, disk or GPU for a per-app breakdown
 
 Every download includes a **1-day Pro trial**. Buy Pro at
-<https://stackdockmac.vercel.app/#pricing>, then paste your key in **Settings → Pro**.
+<https://taipham1803.github.io/stackdock-releases/#pricing>, then paste your key in **Settings → Pro**.
 
 ## Updates
 
