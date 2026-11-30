@@ -9,6 +9,24 @@
     <language>en</language>
     <!-- releases: newest first -->
     <item>
+      <title>Version 1.1.0</title>
+      <pubDate>Mon, 30 Nov 2026 13:51:17 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[**New: Display controls**
+- Brightness slider in the sidebar and in the menu bar, for every display — the built-in screen, Apple displays, and external monitors over DDC/CI (real backlight control), with software dimming as a fallback
+- **Sync brightness across displays** (Pro): drag any brightness slider or press the brightness keys and every display follows, each keeping its own offset
+- **UI size** slider for each display, with a one-click *Recommended* size for sharp text on 1440p and 4K monitors
+- **Turn a display off** without unplugging it — windows move to your other displays. StackDock never turns off your last display, and turns everything back on if no display is left
+- Find it all under the display button in the sidebar, or in the menu bar
+
+**Improvements**
+- No more Keychain password pop-ups at launch. StackDock now asks for access only when you click *Allow Access…*, and explains why first
+- The Spotify now-playing widget no longer needs Automation permission]]></description>
+      <enclosure url="https://github.com/taipham1803/stackdock-releases/releases/download/v1.1.0/StackDock-1.1.0.dmg" type="application/octet-stream" sparkle:edSignature="3LuNutISo5g4vVQSfOHyuypprr+Y4RJ9E/UDEodwIhpG4J7R++OR7GWB8D7P5SD8G2ZTKvHVnDwUMLaW9KmBDw==" length="3503149" />
+    </item>
+    <item>
       <title>Version 1.0.1</title>
       <pubDate>Sat, 28 Nov 2026 19:17:12 +0000</pubDate>
       <sparkle:version>2</sparkle:version>
