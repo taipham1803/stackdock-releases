@@ -9,6 +9,21 @@
     <language>en</language>
     <!-- releases: newest first -->
     <item>
+      <title>Version 1.1.2</title>
+      <pubDate>Tue, 01 Dec 2026 02:27:02 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[**Improvements**
+- Memory use cut roughly in half: StackDock now settles at around 45 MB, down from about 100 MB
+- The AI Usage widget no longer loads your whole Claude Code history into memory on every refresh. It reads transcripts line by line and only reads what's new since the last refresh, which removes a memory spike of several hundred MB at launch
+- The Settings window is only kept in memory while it's open
+
+**Fixes**
+- AI Usage: messages older than 30 days are no longer counted in the 30-day total]]></description>
+      <enclosure url="https://github.com/taipham1803/stackdock-releases/releases/download/v1.1.2/StackDock-1.1.2.dmg" type="application/octet-stream" sparkle:edSignature="vQAHc8vfw9G2JeK6Wj1/dH0uSWrrralGBF5SUtY41MYHCzY2tJpuyZ/OjrWzjd3NSkFFcXgKqBd+g1u5Yl65CQ==" length="3523902" />
+    </item>
+    <item>
       <title>Version 1.1.1</title>
       <pubDate>Tue, 01 Dec 2026 01:09:34 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
