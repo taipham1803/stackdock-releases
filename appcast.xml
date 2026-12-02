@@ -9,6 +9,16 @@
     <language>en</language>
     <!-- releases: newest first -->
     <item>
+      <title>Version 1.1.5</title>
+      <pubDate>Wed, 02 Dec 2026 18:03:35 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[**New**
+- **Anonymous usage statistics.** Once a day StackDock sends one small request so we can count how many people use it. It contains only a random install ID made on your Mac, the StackDock and macOS versions, whether you have the downloaded or App Store version, and whether you use free, trial or Pro. Nothing about your apps, windows, files or clipboard is sent. Turn it off in Settings → General → Privacy; turning it off also deletes the install ID. Details are in the updated [Privacy Policy](https://github.com/taipham1803/stackdock-releases/blob/main/PRIVACY.md)]]></description>
+      <enclosure url="https://github.com/taipham1803/stackdock-releases/releases/download/v1.1.5/StackDock-1.1.5.dmg" type="application/octet-stream" sparkle:edSignature="AS/nKvP/tEIqG5hmybWIlIXuicMr1Py7aJSKzChBhkYAKv89ablWk8fL0rlcNBVAJm1Ybfy+KeFrDkz+QuMhCg==" length="3788815" />
+    </item>
+    <item>
       <title>Version 1.1.4</title>
       <pubDate>Wed, 02 Dec 2026 17:34:14 +0000</pubDate>
       <sparkle:version>7</sparkle:version>
