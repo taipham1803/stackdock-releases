@@ -47,7 +47,7 @@ refuses any update not signed with the StackDock key.
 
 ## Privacy
 
-StackDock has no analytics, no tracking and no account. See the [Privacy Policy](PRIVACY.md).
+StackDock has no ads, no tracking and no account. It sends one anonymous usage ping a day, which you can turn off in Settings. See the [Privacy Policy](PRIVACY.md).
 
 ## Support
 

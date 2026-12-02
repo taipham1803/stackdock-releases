@@ -1,16 +1,23 @@
 # StackDock Privacy Policy
 
-_Effective date: November 28, 2026_
+_Effective date: December 3, 2026_
 
 StackDock is a macOS app made by an independent developer (Tai Pham). This policy explains
-what the app does with your data. In short: **StackDock works on your Mac, has no analytics
-or tracking, and the only personal data we ever receive is what you give us when you buy Pro.**
+what the app does with your data. In short: **StackDock works on your Mac, has no ads or tracking, sends one anonymous usage
+ping a day (which you can turn off), and the only personal data we ever receive is what you
+give us when you buy Pro.**
 
 ## Data stored on your Mac
 
 App groups, saved workspaces, sidebar layout and all preferences are stored locally in the
-app's preferences on your Mac. We have no server and never receive this data. Uninstalling
-StackDock and deleting its preferences removes it.
+app's preferences on your Mac. We never receive this data. Uninstalling StackDock and
+deleting its preferences removes it.
+
+If you turn on **clipboard history** (off by default), the text, links and file paths you
+copy are kept in a file only your user account can read
+(`~/Library/Application Support/StackDock/clipboard.json`); copied images are kept in
+memory until you quit. Copies from password managers and items apps mark as private are
+never kept. Clipboard history never leaves your Mac.
 
 ## System permissions
 
@@ -42,6 +49,16 @@ StackDock makes network requests only in these cases:
      (`cursor.com`) to fetch your own plan usage.
    These tokens stay on your Mac and are never sent anywhere else. The responses are shown
    in the sidebar and not stored or shared.
+3. **Anonymous usage statistics (on by default, can be turned off).** Once a day StackDock
+   sends a small request to our own server (`stackdock-telemetry.harryp.workers.dev`,
+   hosted on Cloudflare) so we can count how many people use the app. It contains only:
+   a random install ID created on your Mac (not tied to you, your Mac or any account),
+   the StackDock version and build, your macOS version, whether you have the downloaded or
+   App Store version, and whether you use the free, trial or Pro version. The server stores
+   the install ID only as a salted hash, keeps no IP addresses, and deletes records after
+   about 13 months. Nothing about your apps, windows, files, clipboard or usage inside the
+   app is sent. Turn it off in *Settings → General → Privacy*; turning it off also deletes
+   the install ID from your Mac. Development builds never send it.
 
 ## Buying StackDock Pro
 
@@ -64,7 +81,7 @@ The 1-day free trial is tracked locally on your Mac; nothing is sent for it.
 
 ## What we don't do
 
-- No analytics, telemetry or crash reporting
+- No analytics beyond the anonymous daily ping above, and no crash reporting
 - No advertising or tracking SDKs
 - No account to create; we only know your name and email if you buy Pro
 - We never sell or share your data
