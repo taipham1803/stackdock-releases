@@ -9,6 +9,21 @@
     <language>en</language>
     <!-- releases: newest first -->
     <item>
+      <title>Version 1.1.3</title>
+      <pubDate>Wed, 02 Dec 2026 16:42:55 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[**Improvements**
+- Downloads no longer asks for permission on its own. Until you allow it, the Downloads row in the sidebar shows "Needs access" with an **Allow** button, and macOS asks only once when you click it. If access is turned off, the row shows **Open Settings**, which takes you to Files & Folders in System Settings
+- AI Usage: when your Cursor session expires or no token is set, the widget shows an **Update token** button. It opens Settings with the Cursor session-token field ready for you to paste into
+
+**Fixes**
+- Displays: the UI size slider no longer shows a dotted line under its track
+- Apple Music no longer shows playback controls under its row in the sidebar (Spotify keeps them)]]></description>
+      <enclosure url="https://github.com/taipham1803/stackdock-releases/releases/download/v1.1.3/StackDock-1.1.3.dmg" type="application/octet-stream" sparkle:edSignature="iJz/bJKu8NXhXqAzYQPyryRowxw5CROVUS2vqBbXUpaTGDT34T7L/yeKOo9AAvW+3vqoPFQpMyj9GXqMCPYvDg==" length="3550080" />
+    </item>
+    <item>
       <title>Version 1.1.2</title>
       <pubDate>Tue, 01 Dec 2026 02:27:02 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
