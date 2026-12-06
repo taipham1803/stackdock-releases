@@ -9,6 +9,22 @@
     <language>en</language>
     <!-- releases: newest first -->
     <item>
+      <title>Version 1.1.6</title>
+      <pubDate>Sun, 06 Dec 2026 18:32:35 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[**Improvements**
+- AI Usage: the Claude Code section now shows which account the limits belong to (email and plan, e.g. Team)
+
+**Fixes**
+- AI Usage: Claude limits could stop updating for hours after Claude Code renewed its sign-in, while the widget still said "just now". StackDock now picks up the renewed sign-in right away
+- AI Usage: when a refresh fails, the widget now says so ("Not updated since 3h ago" and why) instead of showing old numbers as current, and a session or weekly bar whose window has already reset is marked as outdated
+- AI Usage: StackDock no longer renews Claude Code's sign-in by itself, which could interfere with Claude Code's own session. If the sign-in has expired, the widget asks you to open Claude Code once
+- AI Usage: when Claude rate-limits the usage check, StackDock waits as long as asked before trying again]]></description>
+      <enclosure url="https://github.com/taipham1803/stackdock-releases/releases/download/v1.1.6/StackDock-1.1.6.dmg" type="application/octet-stream" sparkle:edSignature="nSjlfsd7INTVCVD1KIzdAla9vMpLTUW7E2yNmP665IHnZG1+Aj6qG2aRGW20h7ksQcsf8m+oj0lJn2PTIL4ZDQ==" length="3803311" />
+    </item>
+    <item>
       <title>Version 1.1.5</title>
       <pubDate>Wed, 02 Dec 2026 18:03:35 +0000</pubDate>
       <sparkle:version>8</sparkle:version>
